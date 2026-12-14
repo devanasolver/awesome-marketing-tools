@@ -63,6 +63,7 @@ Privacy-friendly traffic and product analytics.
 
 Audit sites and track rankings.
 
+- [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) ![stars](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer?style=flat&label=%E2%98%85) - Claude Code plugin for site audits, content plans, schema and link checks. Requires Claude Code and model access. (by the author) _(MIT)_
 - [apify/crawlee](https://github.com/apify/crawlee) ![stars](https://img.shields.io/github/stars/apify/crawlee?style=flat&label=%E2%98%85) - Web scraping and crawling library for Node.js. _(Apache-2.0)_
 - [eliasdabbas/advertools](https://github.com/eliasdabbas/advertools) ![stars](https://img.shields.io/github/stars/eliasdabbas/advertools?style=flat&label=%E2%98%85) - Python tools for online marketing: crawling, sitemaps, robots.txt, SERP and text analysis. _(MIT)_
 - [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) ![stars](https://img.shields.io/github/stars/GoogleChrome/lighthouse?style=flat&label=%E2%98%85) - Automated audits for performance, accessibility and SEO. _(Apache-2.0)_

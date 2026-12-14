@@ -390,5 +390,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "category": "seo",
+    "description": "Claude Code plugin for site audits, content plans, schema and link checks. Requires Claude Code and model access. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-14",
+    "last_commit": "2026-12-03"
   }
 ]

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added leadsets/leadsets-skills to AI for marketing.
+
 ## 2026-10-18
 
 - First version: 49 verified repos in 9 categories.

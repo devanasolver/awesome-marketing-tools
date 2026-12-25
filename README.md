@@ -117,6 +117,7 @@ LLM tools for copy, research and reporting. Check the output before you publish.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ![stars](https://img.shields.io/github/stars/firecrawl/firecrawl?style=flat&label=%E2%98%85) - Turn websites into clean data for language models. _(AGPL-3.0)_
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) ![stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=flat&label=%E2%98%85) - Framework for building applications with language models. _(MIT)_
 - [langgenius/dify](https://github.com/langgenius/dify) ![stars](https://img.shields.io/github/stars/langgenius/dify?style=flat&label=%E2%98%85) - Platform for building LLM apps with workflows and RAG. _(check repo)_
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) ![stars](https://img.shields.io/github/stars/leadsets/leadsets-skills?style=flat&label=%E2%98%85) - GTM skills for AI agents that build B2B prospect lists, enrich and verify contacts, and clean CRM records using the Leadsets API (by the author). _(MIT)_
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) ![stars](https://img.shields.io/github/stars/n8n-io/n8n?style=flat&label=%E2%98%85) - Workflow automation with AI nodes. Fair-code license, check terms. _(check repo)_
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) ![stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat&label=%E2%98%85) - Self-hosted web interface for local and hosted language models. _(check repo)_
 
